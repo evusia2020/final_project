@@ -163,17 +163,6 @@ python main.py
 
 ---
 
-## Команда проєкту
-
-| Студент | Роль |
-|--------|------|
-| Arianna Do | Scrum Master, CLI, інтеграція, документація |
-| Olga Grekova | Team Lead, рев’ю, збереження даних |
-| Danil | Contacts Module |
-| Volodymyr | Notes Module |
-
----
-
 ## План демо-презентації
 
 1. Опис проєкту  
